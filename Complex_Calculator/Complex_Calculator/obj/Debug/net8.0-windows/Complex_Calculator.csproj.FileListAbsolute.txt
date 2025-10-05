@@ -1,0 +1,12 @@
+C:\Users\user\Desktop\c#\Complex_Calculator\Complex_Calculator\obj\Debug\net8.0-windows\Complex_Calculator.Form1.resources
+C:\Users\user\Desktop\c#\Complex_Calculator\Complex_Calculator\obj\Debug\net8.0-windows\Complex_Calculator.csproj.GenerateResource.cache
+C:\Users\user\Desktop\c#\Complex_Calculator\Complex_Calculator\obj\Debug\net8.0-windows\Complex_Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\c#\Complex_Calculator\Complex_Calculator\obj\Debug\net8.0-windows\Complex_Calculator.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\c#\Complex_Calculator\Complex_Calculator\obj\Debug\net8.0-windows\Complex_Calculator.AssemblyInfo.cs
+C:\Users\user\Desktop\c#\Complex_Calculator\Complex_Calculator\obj\Debug\net8.0-windows\Complex_Calculator.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\eee\Complex_Calculator\Complex_Calculator\obj\Debug\net8.0-windows\Complex_Calculator.Form1.resources
+C:\Users\user\Desktop\eee\Complex_Calculator\Complex_Calculator\obj\Debug\net8.0-windows\Complex_Calculator.csproj.GenerateResource.cache
+C:\Users\user\Desktop\eee\Complex_Calculator\Complex_Calculator\obj\Debug\net8.0-windows\Complex_Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\eee\Complex_Calculator\Complex_Calculator\obj\Debug\net8.0-windows\Complex_Calculator.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\eee\Complex_Calculator\Complex_Calculator\obj\Debug\net8.0-windows\Complex_Calculator.AssemblyInfo.cs
+C:\Users\user\Desktop\eee\Complex_Calculator\Complex_Calculator\obj\Debug\net8.0-windows\Complex_Calculator.csproj.CoreCompileInputs.cache
